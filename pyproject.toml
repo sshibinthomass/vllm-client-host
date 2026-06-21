@@ -1,0 +1,9 @@
+[project]
+name = "vllm-client-host"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "vllm>=0.23.0",
+]
